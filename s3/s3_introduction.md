@@ -89,23 +89,23 @@ S3 的 AccessKeyID（或称AccessKey）和 SecretAccessKey（或称SecretKey）�
 
 | **编号** |       **地域**        |        **外网Endpoint**        |            **内网Endpoint**             |
 | ---- | ----------------- | -------------------------- | ----------------------------------- |
-|  1   |    中国-华北一    |    s3-cn-bj.ufileos.com    |    internal.s3-cn-bj.ufileos.com    |
+|  1   |    中国-华北（北京2）    |    s3-cn-bj.ufileos.com    |    internal.s3-cn-bj.ufileos.com    |
 |  2   |     中国-上海     |   s3-cn-sh2.ufileos.com    |   internal.s3-cn-sh2.ufileos.com    |
-|  3   |     中国-广州     |           待支持           |    internal.s3-cn-gd.ufileos.com    |
+|  3   |     中国-华南（广州）     |           待支持           |    internal.s3-cn-gd.ufileos.com    |
 |  4   |     中国-香港     |     s3-hk.ufileos.com      |     internal.s3-hk.ufileos.com      |
 |  5   |    越南-胡志明    |   s3-vn-sng.ufileos.com    |   internal.s3-vn-sng.ufileos.com    |
-|  6   |  尼日利亚-拉各斯  | s3-afr-nigeria.ufileos.com | internal.s3-afr-nigeria.ufileos.com |
-|  7   |     韩国-首尔     |  s3-kr-seoul.ufileos.com   |  internal.s3-kr-seoul.ufileos.com   |
-|  8   |    巴西-圣保罗    |  s3-bra-saopaulo.ufileos.com  |               待支持                |
-|  9   |    美国-洛杉矶    |    s3-us-ca.ufileos.com    |    internal.s3-us-ca.ufileos.com    |
-|  10  |    美国-华盛顿    |    s3-us-ws.ufileos.com    |    internal.s3-us-ws.ufileos.com    |
-|  11  |    阿联酋-迪拜    |  s3-uae-dubai.ufileos.com  |  internal.s3-uae-dubai.ufileos.com  |
-|  12  |   德国-法兰克福   |   s3-ge-fra.ufileos.com    |   internal.s3-ge-fra.ufileos.com    |
-|  13  | 印度尼西亚-雅加达 | s3-idn-jakarta.ufileos.com | internal.s3-idn-jakarta.ufileos.com |
-|  14  |     印度-孟买     | s3-ind-mumbai.ufileos.com  | internal.s3-ind-mumbai.ufileos.com  |
+|  6   |  尼日利亚-尼日利亚（拉各斯）  | s3-afr-nigeria.ufileos.com | internal.s3-afr-nigeria.ufileos.com |
+|  7   |     韩国-韩国（首尔）     |  s3-kr-seoul.ufileos.com   |  internal.s3-kr-seoul.ufileos.com   |
+|  8   |    巴西-巴西（圣保罗）    |  s3-bra-saopaulo.ufileos.com  |               待支持                |
+|  9   |    美国-美国（洛杉矶）    |    s3-us-ca.ufileos.com    |    internal.s3-us-ca.ufileos.com    |
+|  10  |    美国-美国（华盛顿）    |    s3-us-ws.ufileos.com    |    internal.s3-us-ws.ufileos.com    |
+|  11  |    阿联酋-阿联酋（迪拜）    |  s3-uae-dubai.ufileos.com  |  internal.s3-uae-dubai.ufileos.com  |
+|  12  |   德国-德国（法兰克福）   |   s3-ge-fra.ufileos.com    |   internal.s3-ge-fra.ufileos.com    |
+|  13  | 印度尼西亚-印度尼西亚（雅加达） | s3-idn-jakarta.ufileos.com | internal.s3-idn-jakarta.ufileos.com |
+|  14  |     印度-印度（孟买）     | s3-ind-mumbai.ufileos.com  | internal.s3-ind-mumbai.ufileos.com  |
 |  15  |      新加坡       |     s3-sg.ufileos.com      |     internal.s3-sg.ufileos.com      |
 
-注意: *目前中国-华北一，中国-香港，越南-胡志明，韩国-首尔，巴西-圣保罗，美国-洛杉矶，美国-华盛顿地域已经支持https协议，其他地域可支持路径风格https，后续支持虚拟主机风格https (所有地域内网不支持https)*
+注意: *目前中国-华北（北京2），中国-香港，越南-胡志明，韩国-韩国（首尔），巴西-巴西（圣保罗），美国-美国（洛杉矶），美国-美国（华盛顿）地域已经支持https协议，其他地域可支持路径风格https，后续支持虚拟主机风格https (所有地域内网不支持https)*
 
 ### 回调扩展功能支持
 
